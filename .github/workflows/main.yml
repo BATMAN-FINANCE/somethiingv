@@ -1,0 +1,13 @@
+name: Custom Email Action
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch: # This allows you to also trigger it manually
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 24f2005577@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
